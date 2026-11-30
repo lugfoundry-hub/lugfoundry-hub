@@ -67,7 +67,9 @@ Não temos uma stack fixa: escolhemos as ferramentas de acordo com o que o proje
 
 ---
 
-## O time
+<div align="center">
+
+<h2>O time</h2>
 
 <table>
   <tr>
@@ -87,13 +89,15 @@ Não temos uma stack fixa: escolhemos as ferramentas de acordo com o que o proje
     </td>
     <td align="center" width="200">
       <a href="https://github.com/ThiagoSuassuna98">
-        <img src="https://github.com/ThiagoSuassuna98.png" width="100" alt="Thiago Silva"><br>
+        <img src="https://github.com/ThiagoSuassuna98.png" width="100" alt="Thiago Suassuna"><br>
         <b>Thiago Suassuna</b>
       </a><br>
       Apps e automações
     </td>
   </tr>
 </table>
+
+</div>
 
 ---
 
