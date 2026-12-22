@@ -92,7 +92,7 @@ Não temos uma stack fixa: escolhemos as ferramentas de acordo com o que o proje
         <img src="https://github.com/ThiagoSuassuna98.png" width="100" alt="Thiago Suassuna"><br>
         <b>Thiago Suassuna</b>
       </a><br>
-      Apps e automações
+      Cybersecurity and Artificial Intelligence
     </td>
   </tr>
 </table>
